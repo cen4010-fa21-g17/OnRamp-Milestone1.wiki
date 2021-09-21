@@ -3,7 +3,7 @@ This is Group 17's Milestone 1
 ___
 #### Purpose
 * This wiki is where we will posting Milestone 1.
-* I have sectioned off each task on this assignment and you can find them in the sidebar on the right-hand side of the screen.
+* I sectioned off each task for this assignment and you can find them in the sidebar on the right side of the screen.
 * The first draft is due by September 25, 2021.
 * Make sure to click on your appropriate section and update there.
 * Please don't hesitate to ask for help or if need clarification on something.

@@ -4,9 +4,9 @@ ___
 #### Purpose
 * This wiki is where we will posting Milestone 1.
 * I sectioned off each task for this assignment and you can find them in the sidebar on the right side of the screen.
+* Make sure to click on your appropriate section and update there.
 * The first draft is due by September 25, 2021.
 * The final draft is due on September 28, 2021.
-* Make sure to click on your appropriate section and update there.
 * Please don't hesitate to ask for help or if need clarification on something.
 ***
 #### Publication Guidelines

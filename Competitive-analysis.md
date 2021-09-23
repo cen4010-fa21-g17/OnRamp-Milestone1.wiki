@@ -1,5 +1,3 @@
-# Competitive Analysis
-
 The analysis of competitors’ web sites/platforms will focus on six main features (homepage, design, usability, networking, journey, personality). The competitive analysis will utilize a numerical scale (1=bad, 2=poor, 3=fair, 4=good, 5=outstanding) and consists of five web sites/platforms chosen for their focus on portfolio building, personality display, and presenting knowledge through implementation.
 
 |               |     OnRamp    |    Linkedin   |   Handshake   |    Indeed     |     Sumry     |   AngelList   |

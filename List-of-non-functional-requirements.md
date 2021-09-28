@@ -75,7 +75,7 @@ Any number of concurrent users over 50 will cause system performance to halt unt
 
 2. Downtime Impact: Down time will be minimal but will have a splash page informing that the system is down for maintenance. Scheduled down time will be announced ahead of time and is expected to be minimal.
 
-3. Support: There will be help available by email that will filter to assigned developers. Emails will be responded to withing a 24-hour period.
+3. Support: There will be a FAQ page with the most common issues and ways to fix them. There will also be help available by email that will filter to assigned developers. Emails will be responded to within a 24-hour period.
 
 #### Fault Tolerance:
 

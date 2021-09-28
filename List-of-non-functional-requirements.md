@@ -11,9 +11,9 @@ Any number of concurrent users over 50 will cause system performance to halt unt
 
 5. Reliability: Average time of 1 hour or less of downtime within a 3-month period. This downtime is used for maintenance or to update information. On release the system should be 100% operational for the first year of operation. 
 
-6. Minimum Bug Counts: 
-* No more than 10 bugs in the system during integration and testing.
-*No more than 5 bugs remain in system after delivery.
+6. Minimum Bug Counts:  
+> * No more than 10 bugs in the system during integration and testing.  
+> * No more than 5 bugs remain in system after delivery.
 
 7. Execution Speed: Execution speed of the home page using a high-speed internet connection should load within 100-200 milliseconds, depending on cycle time.
 

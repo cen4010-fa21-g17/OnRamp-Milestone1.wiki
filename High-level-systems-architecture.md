@@ -20,7 +20,7 @@
 
 9. MongoDB: will be the NoSQL database system that will be used to build an easily scalable database with flexible and evolving data schemas. License: https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt 
 
-#### ** Other Technologies **
+#### **Other Technologies**
 
 10. Github: will be the code hosting platform that will allow our team to collaboratively work on the app and track it's versions without compromising the integrity of the project.
 
@@ -28,6 +28,6 @@
 
 12. Jira Confluence: will be the collaboration wiki tool that will allow our team to collaboratively develop the documentation necessary for our application. It will also serve as a workspace for sharing knowledge and notes.
 
-#### Browser Compatibility
+#### **Browser Compatibility**
 
 The system will be a web-based web app that operates on at least two of the all of the major browsers, including Google Chrome, Mozilla Firefox, Safari, Opera, and Internet Explorer. It will have functionality in it that will provide alternatives if the browser does not have JavaScript installed on it.

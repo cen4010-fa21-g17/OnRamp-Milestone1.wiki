@@ -14,11 +14,16 @@ ___
 * It's probably going to look funny, so you have to use markdown to style your text
 
 #### Team Roles
-* Team Lead, Front End Team Lead/Developer: David Moore
-* Github Master, Front End Developer: Laura Casals
-* Scrum Master, Back End Developer: Carlos Fonseca
-* Back End Team Lead/Developer: Thiago Goncalves Vasconcelos
-* Back End Developer: Ignacio Albornoz
+* Team Lead, Front End Team Lead/Developer: 
+   * David Moore
+* Github Master, Front End Developer: 
+   * Laura Casals
+* Scrum Master, Back End Developer: 
+   * Carlos Fonseca
+* Back End Team Lead/Developer:  
+   * Thiago Goncalves Vasconcelos
+* Back End Developer: 
+   * Ignacio Albornoz
 
 #### Quick how-to on styling your text
 * for headers use "####" + " " then your section title 
